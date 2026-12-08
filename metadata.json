@@ -1,0 +1,6 @@
+{
+  "name": "每日營養 NutriDay",
+  "description": "Every bite matters. 個人化每日飲食紀錄與營養健康管理平台，結合臺灣食物資料庫、營養計算、視覺化分析與衛教知識。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
